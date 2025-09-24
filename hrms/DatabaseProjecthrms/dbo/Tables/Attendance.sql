@@ -1,7 +1,7 @@
 CREATE TABLE [dbo].[Attendance] (
     [AttendanceId]   UNIQUEIDENTIFIER DEFAULT (newid()) NOT NULL,
-    [EmployeeId]     UNIQUEIDENTIFIER NOT NULL,
     [AttendanceDate] DATE             NOT NULL,
+    [EmployeeId]     UNIQUEIDENTIFIER NOT NULL,
     [CheckInTime]    DATETIME         NULL,
     [CheckOutTime]   DATETIME         NULL,
     [Status]         NVARCHAR (50)    NOT NULL,
